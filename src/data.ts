@@ -66,7 +66,7 @@ export const education: Entry[] = [
     date: "Expected Aug 2027",
     role: "B.S. in Computer Science",
     sub: "Minor in Industrial Engineering · School of Engineering & Applied Science",
-    desc: "Coursework: Intro to Data Science, System Fundamentals, Analysis of Algorithms, Theory of Computation",
+    desc: "Coursework: Machine Learning, Computer Networks, Human-Computer Interaction, Intro to Data Science, System Fundamentals, Analysis of Algorithms, Theory of Computation",
     mark: "SBU",
   },
 ];
