@@ -51,6 +51,10 @@ export const news: { date: string; text: string }[] = [
     text: "Joined the Spatial Intelligence Lab at Stony Brook University as an undergraduate research assistant.",
   },
   {
+    date: "2026.08",
+    text: "Received the History Maker Scholarship (Fall 2026), awarded to a single student.",
+  },
+  {
     date: "2026.06",
     text: "Started a visiting research internship at the Artificial Medical Imaging Lab, Pusan National University.",
   },
@@ -168,6 +172,7 @@ export const awards: { title: string; detail: string; date?: string }[] = [
     date: "Dec 2026",
   },
   { title: "SUNY Korea 2026 Research Challenge", detail: "Dean's Award · Ask, Don't Align", date: "Nov 2026" },
+  { title: "History Maker Scholarship, Fall 2026", detail: "Sole recipient", date: "Aug 2026" },
   { title: "3rd Annual SFM Healthcare Innovation Challenge", detail: "CS Prize · ReChord", date: "Apr 2026" },
   { title: "SBU Datathon 2026", detail: "1st Place, Finance & Economics Track · VisionQuant", date: "Feb 2026" },
   { title: "WolfieTank", detail: "2nd Place · EmoAI", date: "Oct 2025" },
