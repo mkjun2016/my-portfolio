@@ -448,8 +448,7 @@ export default function App() {
               Brook University, advised by Prof. Francois Rameau. Before that, I was a visiting research
               intern at the Artificial Medical Imaging Lab, Pusan National University, and an
               undergraduate researcher at the Computer Vision Lab and the Center for Visual Computing at
-              Stony Brook, where I co-authored a paper on real-time XR volumetric medical imaging (under
-              review for IEEE VR 2027).
+              Stony Brook, where I worked on real-time XR for volumetric medical imaging.
             </p>
             <p data-reveal>Open to research and internship opportunities.</p>
           </div>

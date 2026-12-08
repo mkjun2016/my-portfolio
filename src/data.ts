@@ -39,6 +39,10 @@ export const profile = {
 
 export const news: { date: string; text: string }[] = [
   {
+    date: "2026.12",
+    text: "ReadSeed won the Excellence Award (top 5 of 1,000+ applicants) at the 2026 AI Sangsang Ground: Sangsang Challenge.",
+  },
+  {
     date: "2026.11",
     text: "Received the Dean's Award at the SUNY Korea 2026 Research Challenge for \"Ask, Don't Align\".",
   },
@@ -96,7 +100,6 @@ export const research: Entry[] = [
     role: "Undergraduate Research Assistant",
     sub: "Advised by Prof. Arie E. Kaufman",
     desc: "XR system for volumetric OCT imaging in Unity with gaze-driven slicing and a GPU ray-casting pipeline running at real-time frame rates on consumer HMDs.",
-    badge: "Co-authored paper under review · IEEE VR 2027",
     mark: "CVC",
   },
 ];
@@ -159,6 +162,11 @@ export const projects: Entry[] = [
 ];
 
 export const awards: { title: string; detail: string; date?: string }[] = [
+  {
+    title: "2026 AI Sangsang Ground: Sangsang Challenge",
+    detail: "Excellence Award (top 5 of 20 finalists, 1,000+ applicants) · ReadSeed",
+    date: "Dec 2026",
+  },
   { title: "SUNY Korea 2026 Research Challenge", detail: "Dean's Award · Ask, Don't Align", date: "Nov 2026" },
   { title: "3rd Annual SFM Healthcare Innovation Challenge", detail: "CS Prize · ReChord", date: "Apr 2026" },
   { title: "SBU Datathon 2026", detail: "1st Place, Finance & Economics Track · VisionQuant", date: "Feb 2026" },
