@@ -1,4 +1,4 @@
-import { Hand, Languages, Satellite, ScanEye, type LucideIcon } from "lucide-react";
+import { Hand, Languages, Satellite, ShieldCheck, type LucideIcon } from "lucide-react";
 
 export interface Entry {
   title: string;
@@ -129,6 +129,14 @@ export const experience: Entry[] = [
 
 export const projects: Entry[] = [
   {
+    title: "TER-IDS — Tail-Exit Regret for Intrusion Detection",
+    date: "Fall 2026",
+    desc: "Empirical study of a hard-negative replay loss for low-false-alarm network intrusion detection; a 5,889-parameter MLP reached 52.32% partial AUROC at 0–1% FPR on UNSW-NB15, with 99% fewer parameters than a CNN baseline.",
+    badge: "Course project · CSE 310 Computer Networks",
+    tags: ["PyTorch", "Network Security", "Partial AUC"],
+    icon: ShieldCheck,
+  },
+  {
     title: "ReChord — Real-Time Hand-Gesture Rehab",
     date: "Apr 2026",
     desc: "Tracks 21 hand landmarks at 30+ fps with MediaPipe and recognizes chord shapes, with temporal filtering to suppress false positives.",
@@ -145,14 +153,6 @@ export const projects: Entry[] = [
     tags: ["Earth Engine", "YOLOv11", "Quant"],
     href: "https://github.com/mkjun2016/VisionQuant-Datathon",
     icon: Satellite,
-  },
-  {
-    title: "Edge-Optimized CCTV Analytics",
-    date: "Jun 2025",
-    desc: "Edge video-analytics pipeline that cuts detection latency and bandwidth on constrained networks.",
-    tags: ["PyTorch", "YOLOv8", "Edge Computing"],
-    href: "https://github.com/mkjun2016/edge-opt-cctv",
-    icon: ScanEye,
   },
   {
     title: "EmoAI — Emotion-Aware Translation",
